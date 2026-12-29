@@ -27,6 +27,7 @@ Currently supported App sources:
   - Third Party F-Droid Repos
   - [IzzyOnDroid](https://android.izzysoft.de/)
   - [SourceHut](https://git.sr.ht/)
+  - [Tangled](https://tangled.org/)
 - Other - General:
   - [APKPure](https://apkpure.net/)
   - [Aptoide](https://aptoide.com/)

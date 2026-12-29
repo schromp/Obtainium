@@ -39,6 +39,7 @@ import 'package:obtainium/app_sources/rustore.dart';
 import 'package:obtainium/app_sources/samsunggalaxystore.dart';
 import 'package:obtainium/app_sources/sourceforge.dart';
 import 'package:obtainium/app_sources/sourcehut.dart';
+import 'package:obtainium/app_sources/tangled.dart';
 import 'package:obtainium/app_sources/telegramapp.dart';
 import 'package:obtainium/app_sources/tencent.dart';
 import 'package:obtainium/app_sources/uptodown.dart';
@@ -83,6 +84,7 @@ class SourceProvider {
     () => GitHub(),
     () => GitLab(),
     () => Codeberg(),
+    () => Tangled(),
     () => FDroid(),
     () => FDroidRepo(),
     () => IzzyOnDroid(),
